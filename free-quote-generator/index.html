@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Quote Generator UK – Make a Quote or Estimate and Save as PDF</title>
+<meta name="description" content="Free quote and estimate maker for UK tradespeople and freelancers: add your items, with or without VAT, print or save as a PDF – then turn the accepted quote into an invoice in one click. No sign-up.">
+<link rel="canonical" href="https://self-employed-tools.co.uk/free-quote-generator/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1F3A5F">
+<link rel="icon" href="/favicon.svg?v=20261125" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png?v=20261125" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261125">
+<meta property="og:type" content="website"><meta property="og:url" content="https://self-employed-tools.co.uk/free-quote-generator/"><meta property="og:site_name" content="Self-Employed Tools">
+<meta property="og:title" content="Free Quote Generator UK – Make a Quote or Estimate and Save as PDF"><meta property="og:description" content="Free quote and estimate maker for UK tradespeople and freelancers: add your items, with or without VAT, print or save as a PDF – then turn the accepted quote into an invoice in one click. No sign-up.">
+<meta property="og:image" content="https://self-employed-tools.co.uk/og-image.png?v=20261125"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Free Quote Generator UK – Make a Quote or Estimate and Save as PDF"><meta name="twitter:description" content="Free quote and estimate maker for UK tradespeople and freelancers: add your items, with or without VAT, print or save as a PDF – then turn the accepted quote into an invoice in one click. No sign-up."><meta name="twitter:image" content="https://self-employed-tools.co.uk/og-image.png?v=20261125">
+<link rel="preload" href="/fonts/lexend-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=20261125"><link rel="stylesheet" href="/se.css?v=20261125">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Free quote generator", "url": "https://self-employed-tools.co.uk/free-quote-generator/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (runs in your web browser)", "isAccessibleForFree": true, "inLanguage": "en-GB", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is a quote legally binding?", "acceptedAnswer": {"@type": "Answer", "text": "Once a customer accepts a quote, it usually forms an agreement at that price for the work described. If the work changes, agree a new price in writing before you start the extra work."}}, {"@type": "Question", "name": "Can I turn a quote into an invoice?", "acceptedAnswer": {"@type": "Answer", "text": "Yes – press “Accepted – turn into an invoice”. Your details, the customer and all the items are copied to the invoice generator."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Self-Employed Tools", "item": "https://self-employed-tools.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Free quote generator", "item": "https://self-employed-tools.co.uk/free-quote-generator/"}]}]}</script>
+</head>
+<body data-page="quote">
+<header class="top"><div class="top-in">
+  <a class="logo" href="/" aria-label="Self-Employed Tools – home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="21" y="8" width="22" height="13" rx="5" fill="none" stroke="#F6B93B" stroke-width="5"/>
+<rect x="5" y="18" width="54" height="38" rx="9" fill="#F6B93B"/><path d="M38.5 30.5c-1-2.6-3.3-4-6-4-3.9 0-6.3 2.7-6.3 6.2v12.8M22 38h12M22 46h17" fill="none" stroke="#1F3A5F" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Self-Employed <span>Tools</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+  <nav class="nav" id="nav" aria-label="Tools"><a href="/">All tools</a><a href="/making-tax-digital-checker/">Making Tax Digital</a><a href="/self-employed-tax-calculator/">Tax calculator</a><a href="/mileage-allowance-calculator/">Mileage</a><a href="/free-invoice-generator/">Invoices</a><a href="/vat-calculator/">VAT</a><a href="/self-assessment-deadlines/">Deadlines</a><a href="/expenses/">Expenses</a></nav>
+</div></header>
+<main>
+<div class="hero"><h1>Free quote generator</h1><p>Make a professional quote in a couple of minutes, save it as a PDF – and when the customer says yes, turn it into an invoice with one click.</p></div>
+<section class="card tbox iv">
+    <div class="iv-grid"><div class="iv-form">
+      <h3>Your details</h3>
+      <label class="field">Your name or business name<input id="ivName" autocomplete="organization"></label>
+      <label class="field">Address<textarea id="ivAddr" rows="3" autocomplete="street-address"></textarea></label>
+      <div class="two"><label class="field">Email<input id="ivEmail" type="email" autocomplete="email"></label><label class="field">Phone<input id="ivPhone" type="tel" autocomplete="tel"></label></div>
+      <h3>Quote for</h3>
+      <label class="field">Customer name<input id="ivCName"></label>
+      <label class="field">Customer address<textarea id="ivCAddr" rows="3"></textarea></label>
+      <h3>Quote</h3>
+      <div class="three"><label class="field">Quote number<input id="ivNum"></label><label class="field">Date<input id="ivDate" type="date"></label>
+        <label class="field">Valid for<select id="ivTerms"><option value="14">14 days</option><option value="30">30 days</option><option value="60">60 days</option><option value="90">90 days</option></select></label></div>
+      <h3>Items</h3>
+      <div class="iv-head"><span>Description</span><span>Qty</span><span>Price £</span><span></span></div>
+      <div id="ivItems"></div><button class="small-btn" id="ivAddLine" type="button">+ Add a line</button>
+      <label class="chk vat"><input type="checkbox" id="ivVat"> I’m VAT registered – add VAT</label>
+      <div class="two" id="ivVatBox" hidden><label class="field">VAT number<input id="ivVatNo"></label><label class="field">VAT rate %<input id="ivRate" inputmode="decimal"></label></div>
+      <h3>Notes</h3>
+      <label class="field">Terms and notes (what’s included, start date, deposit…)<textarea id="ivNotes" rows="3"></textarea></label>
+    </div><div class="iv-side">
+      <div class="iv-btns"><button class="btn go" id="ivPrint" type="button">🖨️ Print / save as PDF</button><button class="btn ghost" id="ivToInvoice" type="button">✅ Accepted – turn into an invoice</button><button class="btn ghost" id="ivNext" type="button">Start next quote</button></div>
+      <div class="iv-paper" id="ivPaper"></div>
+      <p class="hint">To save a PDF, press Print and choose <b>Save as PDF</b> as the printer.</p>
+    </div></div>
+  </section>
+</main>
+<section class="info"><h2>What to put in a quote</h2>
+  <ul><li>A clear description of the work, and what’s <em>not</em> included</li><li>A price for each part, and whether VAT is included</li><li>How long the price is valid for – materials costs change</li><li>When you can start, and roughly how long it will take</li><li>Any deposit and how you want to be paid</li></ul>
+  <h2>Quote or estimate?</h2>
+  <p>A <strong>quote</strong> is a fixed price – once the customer accepts it, you can’t normally charge more unless the job changes. An <strong>estimate</strong> is a best guess that may change. If you’re not sure of the final cost, write “Estimate” in the notes and explain what could change the price.</p>
+  <p>When the customer says yes, press <em>Accepted – turn into an invoice</em> and your items and customer details move straight across to the <a href="/free-invoice-generator/">invoice generator</a>.</p><h2>More free tools</h2><div class="tools"><a class="tcard" href="/making-tax-digital-checker/"><i>📅</i><b>Making Tax Digital checker</b><span>Do you need MTD for Income Tax – and from when?</span></a><a class="tcard" href="/self-employed-tax-calculator/"><i>🧮</i><b>Self-employed tax calculator</b><span>Income tax, National Insurance and take-home pay.</span></a><a class="tcard" href="/mileage-allowance-calculator/"><i>🚗</i><b>Mileage allowance calculator</b><span>Claim 55p a mile – with a journey log.</span></a><a class="tcard" href="/free-invoice-generator/"><i>🧾</i><b>Free invoice generator</b><span>Make a professional invoice and save it as a PDF.</span></a><a class="tcard" href="/income-and-expenses-tracker/"><i>📒</i><b>Income and expenses tracker</b><span>Keep simple records, grouped into MTD quarters.</span></a><a class="tcard" href="/self-assessment-deadlines/"><i>⏳</i><b>Self Assessment deadlines</b><span>Countdown to 31 January, 31 July and MTD dates.</span></a><a class="tcard" href="/how-much-to-save-for-tax/"><i>🐷</i><b>How much to save for tax</b><span>What to put aside from every payment.</span></a><a class="tcard" href="/day-rate-calculator/"><i>💼</i><b>Day rate calculator</b><span>What to charge per day or hour to hit your target.</span></a></div><p class="all-tools"><a href="/">See all free tools →</a></p><h2>Frequently asked questions</h2><div class="faq"><details><summary>Is a quote legally binding?</summary><p>Once a customer accepts a quote, it usually forms an agreement at that price for the work described. If the work changes, agree a new price in writing before you start the extra work.</p></details><details><summary>Can I turn a quote into an invoice?</summary><p>Yes – press “Accepted – turn into an invoice”. Your details, the customer and all the items are copied to the invoice generator.</p></details></div></section>
+<footer><div class="foot-in">
+  <div class="foot-links"><a href="/making-tax-digital-checker/">Making Tax Digital checker</a> · <a href="/self-employed-tax-calculator/">Self-employed tax calculator</a> · <a href="/mileage-allowance-calculator/">Mileage allowance calculator</a> · <a href="/free-invoice-generator/">Free invoice generator</a> · <a href="/income-and-expenses-tracker/">Income and expenses tracker</a> · <a href="/self-assessment-deadlines/">Self Assessment deadlines</a> · <a href="/how-much-to-save-for-tax/">How much to save for tax</a> · <a href="/day-rate-calculator/">Day rate calculator</a> · <a href="/vat-calculator/">VAT calculator</a> · <a href="/working-from-home-allowance/">Working from home allowance</a> · <a href="/cis-tax-refund-calculator/">CIS tax refund calculator</a> · <a href="/do-i-need-to-tell-hmrc/">Do I need to tell HMRC?</a> · <a href="/landlord-tax-calculator/">Landlord tax calculator</a> · <a href="/sole-trader-vs-limited-company/">Sole trader or limited company?</a> · <a href="/free-quote-generator/">Free quote generator</a> · <a href="/self-assessment-late-penalty-calculator/">Late penalty calculator</a> · <a href="/student-loan-self-employed/">Student loan repayments</a> · <a href="/payments-on-account-calculator/">Payments on account</a> · <a href="/100k-tax-trap-calculator/">The £100k tax trap</a> · <a href="/expenses/">Expenses guides by trade</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></div>
+  <div><strong>Free tools for UK sole traders and landlords.</strong> Estimates only, not tax advice. Everything runs on your device – nothing you type is sent anywhere. <a href="/privacy/">Privacy</a>.</div>
+  <div>Not connected with HMRC or the UK government. © 2026 self-employed-tools.co.uk</div>
+</div></footer>
+<script src="/common.js?v=20261125"></script><script src="/pages/rates.js?v=20261125"></script><script src="/pages/invoice.js?v=20261125"></script>
+<script data-goatcounter="https://selfemployedtools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
