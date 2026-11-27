@@ -17,7 +17,10 @@ CT.load = (key, def) => { try { const v = JSON.parse(localStorage.getItem('ct-' 
 CT.save = (key, val) => { try { localStorage.setItem('ct-' + key, JSON.stringify(val)); } catch(e) {} };
 
 // ---------- visit counting (GoatCounter, no cookies) ----------
-CT.track = name => { try { if(window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'use-' + name, title: 'Used: ' + name, event: true, no_session: true }); } catch(e) {} };
+/* Each tool use is counted once per page visit (the calculators recalculate on every keystroke).
+   Contact forms are always counted. */
+CT._sent = new Set();
+CT.track = name => { try { if(CT._sent.has(name) && name !== 'contact-form-sent') return; CT._sent.add(name); if(window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'use-' + name, title: 'Used: ' + name, event: true, no_session: true }); } catch(e) {} };
 
 // ---------- sound, made in the browser (no files) ----------
 let actx = null;
