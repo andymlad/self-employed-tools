@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mileage Allowance Calculator 2026/27 – 55p a Mile for the Self-Employed</title>
+<meta name="description" content="Free HMRC mileage allowance calculator for the self-employed: 55p a mile for the first 10,000 business miles in 2026/27 (45p before), then 25p. Motorcycles 24p. With a free journey log you can download.">
+<link rel="canonical" href="https://self-employed-tools.co.uk/mileage-allowance-calculator/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1F3A5F">
+<link rel="icon" href="/favicon.svg?v=20261130" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png?v=20261130" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261130">
+<meta property="og:type" content="website"><meta property="og:url" content="https://self-employed-tools.co.uk/mileage-allowance-calculator/"><meta property="og:site_name" content="Self-Employed Tools">
+<meta property="og:title" content="Mileage Allowance Calculator 2026/27 – 55p a Mile for the Self-Employed"><meta property="og:description" content="Free HMRC mileage allowance calculator for the self-employed: 55p a mile for the first 10,000 business miles in 2026/27 (45p before), then 25p. Motorcycles 24p. With a free journey log you can download.">
+<meta property="og:image" content="https://self-employed-tools.co.uk/og-image.png?v=20261130"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Mileage Allowance Calculator 2026/27 – 55p a Mile for the Self-Employed"><meta name="twitter:description" content="Free HMRC mileage allowance calculator for the self-employed: 55p a mile for the first 10,000 business miles in 2026/27 (45p before), then 25p. Motorcycles 24p. With a free journey log you can download."><meta name="twitter:image" content="https://self-employed-tools.co.uk/og-image.png?v=20261130">
+<link rel="preload" href="/fonts/lexend-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=20261130"><link rel="stylesheet" href="/se.css?v=20261130">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Mileage allowance calculator", "url": "https://self-employed-tools.co.uk/mileage-allowance-calculator/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (runs in your web browser)", "isAccessibleForFree": true, "inLanguage": "en-GB", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the HMRC mileage rate for 2026/27?", "acceptedAnswer": {"@type": "Answer", "text": "55p a mile for cars and vans for the first 10,000 business miles, then 25p a mile. Motorcycles are 24p a mile. The 55p rate started on 6 April 2026 – it was 45p before."}}, {"@type": "Question", "name": "Can I claim mileage and fuel?", "acceptedAnswer": {"@type": "Answer", "text": "No – the mileage rate already covers fuel and all other running costs. You can claim parking and tolls separately."}}, {"@type": "Question", "name": "How much tax does claiming mileage save?", "acceptedAnswer": {"@type": "Answer", "text": "Your claim comes off your profit, so a basic-rate taxpayer saves about 26p in every £1 claimed (20% income tax plus 6% Class 4 National Insurance)."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Self-Employed Tools", "item": "https://self-employed-tools.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Mileage allowance calculator", "item": "https://self-employed-tools.co.uk/mileage-allowance-calculator/"}]}]}</script>
+</head>
+<body data-page="miles">
+<header class="top"><div class="top-in">
+  <a class="logo" href="/" aria-label="Self-Employed Tools – home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="21" y="8" width="22" height="13" rx="5" fill="none" stroke="#F6B93B" stroke-width="5"/>
+<rect x="5" y="18" width="54" height="38" rx="9" fill="#F6B93B"/><path d="M38.5 30.5c-1-2.6-3.3-4-6-4-3.9 0-6.3 2.7-6.3 6.2v12.8M22 38h12M22 46h17" fill="none" stroke="#1F3A5F" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Self-Employed <span>Tools</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+  <nav class="nav" id="nav" aria-label="Tools"><a href="/">All tools</a><a href="/making-tax-digital-checker/">Making Tax Digital</a><a href="/self-employed-tax-calculator/">Tax calculator</a><a href="/mileage-allowance-calculator/" class="on" aria-current="page">Mileage</a><a href="/free-invoice-generator/">Invoices</a><a href="/vat-calculator/">VAT</a><a href="/self-assessment-deadlines/">Deadlines</a><a href="/expenses/">Expenses</a></nav>
+</div></header>
+<main>
+<div class="hero"><h1>Mileage allowance calculator</h1><p>Work out how much you can claim for business miles using HMRC’s flat rates – now 55p a mile for cars and vans – and keep a simple log of your journeys.</p></div>
+<section class="card tbox">
+    <div class="tool-grid"><div class="tool-form">
+      <label class="field">Tax year<select id="mlYear"></select></label>
+      <label class="field">Business miles by car or van<input id="mlCar" inputmode="decimal" placeholder="e.g. 8,500"></label>
+      <label class="field">Business miles by motorcycle<input id="mlMoto" inputmode="decimal" placeholder="optional"></label>
+      <p class="hint left" id="mlRates"></p>
+    </div><div class="tool-out"><div id="mlOut" hidden>
+      <div class="big-res"><span>You can claim</span><b id="mlTotal"></b></div>
+      <table class="data" id="mlTable"></table><p class="tip" id="mlSave"></p></div></div></div>
+    <div class="log"><h2>Journey log</h2>
+      <form class="log-add" id="mlAdd"><input type="date" id="jDate" aria-label="Date"><input id="jWhat" placeholder="Journey, e.g. Home to client in Leeds" aria-label="Journey">
+        <input id="jMiles" inputmode="decimal" placeholder="Miles" aria-label="Miles"><select id="jVeh" aria-label="Vehicle"><option value="car">🚗 Car/van</option><option value="moto">🏍️ Motorcycle</option></select>
+        <label class="chk"><input type="checkbox" id="jReturn"> Return trip</label><button class="small-btn go" type="submit">+ Add</button></form>
+      <table class="data log-t"><thead><tr><th>Date</th><th>Journey</th><th>Miles</th><th></th><th></th></tr></thead><tbody id="mlLog"></tbody></table>
+      <div class="log-foot"><span id="mlLogTot"></span><button class="small-btn" id="mlUse" type="button">Use these miles above ↑</button><button class="small-btn" id="mlCsv" type="button">⬇ Download as a spreadsheet (CSV)</button></div>
+      <p class="hint left">Your log is saved on this device only. Download it regularly to keep a copy for your records.</p></div>
+    <p class="disclaimer">ℹ️ Estimates only, using the official rates (last checked 25 November 2026). This isn’t tax advice – check <a href="https://www.gov.uk/working-for-yourself" target="_blank" rel="noopener">gov.uk</a> or speak to an accountant for your own situation.</p>
+  </section>
+</main>
+<section class="info"><h2>HMRC mileage rates for the self-employed</h2>
+  <table class="data"><thead><tr><th>Vehicle</th><th>2026/27 (from 6 April 2026)</th><th>2025/26</th></tr></thead><tbody>
+  <tr><td>Cars and vans – first 10,000 business miles</td><td>55p a mile</td><td>45p a mile</td></tr>
+  <tr><td>Cars and vans – after 10,000 miles</td><td>25p a mile</td><td>25p a mile</td></tr>
+  <tr><td>Motorcycles</td><td>24p a mile</td><td>24p a mile</td></tr></tbody></table>
+  <p>The flat rate covers all your running costs – fuel, insurance, repairs, servicing and wear and tear – so you don’t need to keep those receipts. You can still claim parking and tolls on top.</p>
+  <h2>Which journeys count?</h2>
+  <ul><li><strong>Yes:</strong> trips to see clients or customers, to collect supplies, between sites, and to a temporary place of work.</li>
+  <li><strong>No:</strong> ordinary commuting to a permanent workplace, or personal trips.</li></ul>
+  <p>Once you use the flat rate for a vehicle, you must keep using it for as long as you use that vehicle in your business. Keep a record of the date, journey and miles for each trip – the journey log above does this for you.</p>
+  <p>Official guidance: <a href="https://www.gov.uk/simpler-income-tax-simplified-expenses/vehicles" target="_blank" rel="noopener">simplified expenses for vehicles</a> on gov.uk.</p><h2>More free tools</h2><div class="tools"><a class="tcard" href="/expenses/"><i>📚</i><b>Expenses guides by trade</b><span>What plumbers, cleaners, drivers and 17 more trades can claim.</span></a><a class="tcard" href="/making-tax-digital-checker/"><i>📅</i><b>Making Tax Digital checker</b><span>Do you need MTD for Income Tax – and from when?</span></a><a class="tcard" href="/self-employed-tax-calculator/"><i>🧮</i><b>Self-employed tax calculator</b><span>Income tax, National Insurance and take-home pay.</span></a><a class="tcard" href="/free-invoice-generator/"><i>🧾</i><b>Free invoice generator</b><span>Make a professional invoice and save it as a PDF.</span></a><a class="tcard" href="/income-and-expenses-tracker/"><i>📒</i><b>Income and expenses tracker</b><span>Keep simple records, grouped into MTD quarters.</span></a><a class="tcard" href="/self-assessment-deadlines/"><i>⏳</i><b>Self Assessment deadlines</b><span>Countdown to 31 January, 31 July and MTD dates.</span></a><a class="tcard" href="/how-much-to-save-for-tax/"><i>🐷</i><b>How much to save for tax</b><span>What to put aside from every payment.</span></a><a class="tcard" href="/day-rate-calculator/"><i>💼</i><b>Day rate calculator</b><span>What to charge per day or hour to hit your target.</span></a></div><p class="all-tools"><a href="/">See all free tools →</a></p><h2>Frequently asked questions</h2><div class="faq"><details><summary>What is the HMRC mileage rate for 2026/27?</summary><p>55p a mile for cars and vans for the first 10,000 business miles, then 25p a mile. Motorcycles are 24p a mile. The 55p rate started on 6 April 2026 – it was 45p before.</p></details><details><summary>Can I claim mileage and fuel?</summary><p>No – the mileage rate already covers fuel and all other running costs. You can claim parking and tolls separately.</p></details><details><summary>How much tax does claiming mileage save?</summary><p>Your claim comes off your profit, so a basic-rate taxpayer saves about 26p in every £1 claimed (20% income tax plus 6% Class 4 National Insurance).</p></details></div></section>
+<footer><div class="foot-in">
+  <div class="foot-links"><a href="/making-tax-digital-checker/">Making Tax Digital checker</a> · <a href="/self-employed-tax-calculator/">Self-employed tax calculator</a> · <a href="/mileage-allowance-calculator/">Mileage allowance calculator</a> · <a href="/free-invoice-generator/">Free invoice generator</a> · <a href="/income-and-expenses-tracker/">Income and expenses tracker</a> · <a href="/self-assessment-deadlines/">Self Assessment deadlines</a> · <a href="/how-much-to-save-for-tax/">How much to save for tax</a> · <a href="/day-rate-calculator/">Day rate calculator</a> · <a href="/vat-calculator/">VAT calculator</a> · <a href="/working-from-home-allowance/">Working from home allowance</a> · <a href="/cis-tax-refund-calculator/">CIS tax refund calculator</a> · <a href="/do-i-need-to-tell-hmrc/">Do I need to tell HMRC?</a> · <a href="/landlord-tax-calculator/">Landlord tax calculator</a> · <a href="/sole-trader-vs-limited-company/">Sole trader or limited company?</a> · <a href="/free-quote-generator/">Free quote generator</a> · <a href="/self-assessment-late-penalty-calculator/">Late penalty calculator</a> · <a href="/student-loan-self-employed/">Student loan repayments</a> · <a href="/payments-on-account-calculator/">Payments on account</a> · <a href="/100k-tax-trap-calculator/">The £100k tax trap</a> · <a href="/expenses/">Expenses guides by trade</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></div>
+  <div><strong>Free tools for UK sole traders and landlords.</strong> Estimates only, not tax advice. Everything runs on your device – nothing you type is sent anywhere. <a href="/privacy/">Privacy</a>.</div>
+  <div>Not connected with HMRC or the UK government. © 2026 self-employed-tools.co.uk</div>
+</div></footer>
+<script src="/common.js?v=20261130"></script><script src="/pages/rates.js?v=20261130"></script><script src="/pages/mileage.js?v=20261130"></script>
+<script data-goatcounter="https://selfemployedtools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
