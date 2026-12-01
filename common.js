@@ -17,10 +17,20 @@ CT.load = (key, def) => { try { const v = JSON.parse(localStorage.getItem('ct-' 
 CT.save = (key, val) => { try { localStorage.setItem('ct-' + key, JSON.stringify(val)); } catch(e) {} };
 
 // ---------- visit counting (GoatCounter, no cookies) ----------
-/* Each tool use is counted once per page visit (the calculators recalculate on every keystroke).
-   Contact forms are always counted. */
+/* Tool usage in GoatCounter (only the tool name is sent, never figures people type):
+   use-NAME   – once per person per session (GoatCounter de-duplicates) = people who used it
+   press-NAME – once per page visit (the calculators recalculate on every keystroke) = total uses
+   Contact forms are always counted once per send. */
 CT._sent = new Set();
-CT.track = name => { try { if(CT._sent.has(name) && name !== 'contact-form-sent') return; CT._sent.add(name); if(window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'use-' + name, title: 'Used: ' + name, event: true, no_session: true }); } catch(e) {} };
+/* Only count a use once the visitor has typed or clicked – some calculators show a starting answer on load */
+CT._live = false;
+['input', 'change', 'click', 'keydown'].forEach(t => document.addEventListener(t, () => { CT._live = true; }, true));
+CT.track = name => { try { const gc = window.goatcounter; if(!gc || !gc.count) return;
+  if(name === 'contact-form-sent'){ gc.count({ path: 'use-contact-form-sent', title: 'Used: contact-form-sent', event: true, no_session: true }); return; }
+  if(!CT._live || CT._sent.has(name)) return; CT._sent.add(name);
+  gc.count({ path: 'use-' + name, title: 'Used: ' + name, event: true });
+  gc.count({ path: 'press-' + name, title: 'Pressed: ' + name, event: true, no_session: true });
+} catch(e) {} };
 
 // ---------- sound, made in the browser (no files) ----------
 let actx = null;
