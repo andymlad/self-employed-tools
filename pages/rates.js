@@ -1,5 +1,5 @@
 /* ALL TAX FIGURES LIVE HERE – check and update every April against gov.uk.
-   Checked 25 Nov 2026 against:
+   Checked 23 Dec 2026 against:
    - gov.uk/income-tax-rates and "Income Tax rates and allowances for current and previous tax years" (updated 6 April 2026)
    - gov.uk/scottish-income-tax and gov.scot "Scottish Income Tax rates and bands 2026 to 2027"
    - gov.uk/self-employed-national-insurance-rates
@@ -29,7 +29,7 @@ const RATES = {
   },
 };
 const RATES_DEFAULT = '2026-27';
-const RATES_CHECKED = '25 November 2026';
+const RATES_CHECKED = '23 December 2026';
 
 /* Making Tax Digital for Income Tax: qualifying income (self-employment turnover + property income, before expenses)
    on the tax return for `year` must be MORE THAN `over` – then you start on `start`. */
@@ -39,12 +39,12 @@ const MTD = [
   { year: '2026-27', over: 20000, start: '6 April 2028', taxYear: '2028-29' },
 ];
 
-/* VAT (checked on gov.uk 25 Nov 2026): register when taxable turnover in the last 12 months is MORE THAN the threshold */
+/* VAT (checked on gov.uk 23 Dec 2026): register when taxable turnover in the last 12 months is MORE THAN the threshold */
 const VAT = { threshold: 90000, deregister: 88000, rates: [20, 5, 0] };
 /* Working from home flat rates (simplified expenses), per month */
 const HOME_RATES = [[101, 26], [51, 18], [25, 10]];
 
-/* Construction Industry Scheme deduction rates (gov.uk, checked 25 Nov 2026) – deducted from labour, not materials or VAT */
+/* Construction Industry Scheme deduction rates (gov.uk, checked 23 Dec 2026) – deducted from labour, not materials or VAT */
 const CIS = { registered: 0.20, unregistered: 0.30, gross: 0 };
 /* Tax-free allowances (gov.uk tax-free allowances on property and trading income; Rent a Room; platform reporting) */
 const ALLOW = { trading: 1000, property: 1000, rentARoom: 7500, rentARoomShared: 3750, personalItem: 6000, platformSales: 30, platformAmount: 1700 };
@@ -64,6 +64,15 @@ const STUDENT = {
 };
 /* Late Self Assessment (not in Making Tax Digital). Late payment interest = base rate + 4% = 8% from 24 Nov 2026 */
 const PENALTY = { first: 100, daily: 10, dailyMax: 90, min: 300, pct: 0.05, latePay: 0.05, interest: 0.08, interestFrom: '24 November 2026' };
+
+/* Capital Gains Tax on residential property (gov.uk, checked 23 Dec 2026): 18% within the basic rate band, 24% above.
+   UK residential property gains must be reported and paid within 60 days of completion. Scottish taxpayers use the UK bands for CGT. */
+const CGT = { low: 0.18, high: 0.24, exempt: 3000, basicBand: 37700, finalMonths: 9, days: 60 };
+/* Maternity Allowance 2026/27 for the self-employed (gov.uk/maternity-allowance, checked 23 Dec 2026) */
+const MATERNITY = { full: 194.32, low: 27, weeks: 39, needClass2: 13, testWeeks: 66, needRegistered: 26 };
+/* Voluntary National Insurance 2026/27: Class 3 weekly rate; new State Pension (full rate £241.30 a week from April 2026, 35 qualifying years) */
+const VOLUNTARY = { class3: 18.40 };
+const PENSION = { fullWeekly: 241.30, years: 35 };
 
 /* Shared helpers */
 const SE = {

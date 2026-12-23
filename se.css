@@ -141,3 +141,5 @@ td.income{color:#1d8f53;font-weight:700}td.expense{color:#b4442c;font-weight:700
 .guide h2{font-size:1.1rem;margin:4px 0 8px}.guide ul{margin:0 0 16px;padding-left:20px}.guide li{margin:5px 0}
 .g-yes li::marker{content:'✓  ';color:#1d8f53;font-weight:800}.g-no li::marker{content:'✕  ';color:#b4442c;font-weight:800}
 .all-tools{text-align:center;margin:10px 0 0;font-weight:700}
+.card.updated{margin-top:-12px;padding:12px 20px;border-radius:16px;background:#eef7f1;border-color:#bfe2cc;box-shadow:none;font-size:.95rem}
+.updated a{font-weight:600;white-space:nowrap}
